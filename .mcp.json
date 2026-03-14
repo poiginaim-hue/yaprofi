@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "telegram-mcp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/home/user/yaprofi/telegram-mcp",
+        "run",
+        "main.py"
+      ]
+    }
+  }
+}
